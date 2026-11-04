@@ -3,10 +3,7 @@ let eventsContainer = document.getElementById(`eventsContainer`)
 let noEvents = document.getElementById(`noEvents`)
 let moreInformation = document.getElementById(`moreInformation`)
 let eligibilityText = document.getElementById(`eligibilityText`)
-let currentEvents = [{what: "Hy-Vee Bagging Fundraiser",
-    where: "14955 W 151st St, Olathe, KS 66062",
-    when: "November 8, 8:00 AM - 12:00 PM",
-    desc: "Wear a computer science shirt or an Olathe South shirt if you've lost your academy and carnival shirts. Bring tip jars!"}]
+let currentEvents = []
 
 function member() {
     information.style.display = `flex`
