@@ -12,12 +12,10 @@ let currentEvents = [{what: "Olathe South's Computer Science Carnival",
 
 function updateApplicationStatus() {
     let applicationDetails = {
-        color: applicationStatus == `closed` ? `black` : `blue`,
         href: applicationStatus == `closed` ? `` : `https://forms.gle/JiTtG4RtrLFwvuKg7`,
         disabledLink: applicationStatus == `closed` ? `add` : `remove`,
         textContent: applicationStatus == `closed` ? `The application is currently closed. It opens in September!` : `Application Link (Closes October 2nd, 11:59 PM)`,
     }
-    //application.style.color = applicationDetails.color
     application.href = applicationDetails.href
     if (applicationDetails.disabledLink == `add`) {
         application.classList.add(`disabled-link`)
