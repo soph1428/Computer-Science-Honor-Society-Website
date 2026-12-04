@@ -5,6 +5,7 @@ let eventsContainer = document.getElementById(`eventsContainer`)
 let noEvents = document.getElementById(`noEvents`)
 let moreInformation = document.getElementById(`moreInformation`)
 let eligibilityText = document.getElementById(`eligibilityText`)
+
 let currentEvents = [{what: "Olathe South's Computer Science Carnival",
     where: "Olathe South High School: 1640 E 151st St, Olathe, KS 66062",
     when: "March 6, 2027 (Time is TBD)",
