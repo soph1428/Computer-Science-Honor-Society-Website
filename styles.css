@@ -3,3 +3,9 @@ button {
 } button:hover {
     background-color: palegoldenrod;
 }
+.disabled-link {
+    pointer-events: none;
+    cursor: default;
+    color: black;
+    text-decoration: none;
+}
