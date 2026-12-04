@@ -5,9 +5,25 @@ let eventsContainer = document.getElementById(`eventsContainer`)
 let noEvents = document.getElementById(`noEvents`)
 let moreInformation = document.getElementById(`moreInformation`)
 let eligibilityText = document.getElementById(`eligibilityText`)
-let currentEvents = []
+let currentEvents = [{what: "Olathe South's Computer Science Carnival",
+    where: "Olathe South High School: 1640 E 151st St, Olathe, KS 66062",
+    when: "March 6, 2027 (Time is TBD)",
+    requirements: "What to bring: TBD"}]
 
-function member() {
+function updateApplicationStatus() {
+    let applicationDetails = {
+        href: applicationStatus == `closed` ? `` : `https://forms.gle/JiTtG4RtrLFwvuKg7`,
+        disabledLink: applicationStatus == `closed` ? `add` : `remove`,
+        textContent: applicationStatus == `closed` ? `The application is currently closed. It opens in September!` : `Application Link (Closes October 2nd, 11:59 PM)`,
+    }
+    application.href = applicationDetails.href
+    if (applicationDetails.disabledLink == `add`) {
+        application.classList.add(`disabled-link`)
+    } else application.classList.remove(`disabled-link`)
+    application.innerHTML = applicationDetails.textContent + `<br><br>`
+}
+
+function showAllInformation(memberType) {
     information.style.display = `flex`
     scrollTo(0, document.body.scrollHeight / 3)
     showInformation(memberType)
